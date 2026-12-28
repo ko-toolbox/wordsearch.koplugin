@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.6.5] - 2026-12-28
+
+### Changed
+- Words with no vowel are gone from the lists: BLDG, BLVD, CTRL, KBPS,
+  MBPS, RSVP, SQRT in English; PFFT in French.
+
 ## [1.6.4] - 2026-12-16
 
 ### Changed
